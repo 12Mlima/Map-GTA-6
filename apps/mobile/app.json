@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "GTA 6 Explorer",
+    "slug": "gta6-explorer",
+    "scheme": "gta6explorer",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "@maplibre/maplibre-react-native"
+    ],
+    "android": {
+      "package": "com.gta6explorer.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.gta6explorer.app"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "marsellimas-team"
+  }
+}

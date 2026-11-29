@@ -1,0 +1,3 @@
+import { SafeAreaView, StyleSheet, Text } from 'react-native';
+export default function ProfileScreen(){return <SafeAreaView style={s.root}><Text style={s.kicker}>GTA 6 EXPLORER</Text><Text style={s.title}>Perfil</Text><Text style={s.copy}>Conta, sincronização, preferências e perfis de exploração entram nesta área.</Text></SafeAreaView>}
+const s=StyleSheet.create({root:{flex:1,backgroundColor:'#080B10',padding:22},kicker:{color:'#F4B942',fontSize:10,letterSpacing:2,fontWeight:'800',marginTop:24},title:{color:'#F4F6F8',fontSize:30,fontWeight:'900',marginTop:6},copy:{color:'#AAB4BF',fontSize:14,marginTop:18,lineHeight:22}});
