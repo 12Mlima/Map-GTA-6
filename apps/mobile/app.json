@@ -2,17 +2,18 @@
   "expo": {
     "name": "GTA 6 Explorer",
     "slug": "gta6-explorer",
+    "icon": "./assets/icon.png",
     "scheme": "gta6explorer",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "newArchEnabled": true,
-    "plugins": [
-      "expo-router",
-      "@maplibre/maplibre-react-native"
-    ],
+    "plugins": ["expo-router", "@maplibre/maplibre-react-native", "expo-status-bar"],
     "android": {
-      "package": "com.gta6explorer.app"
+      "package": "com.gta6explorer.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
     },
     "ios": {
       "bundleIdentifier": "com.gta6explorer.app"
@@ -20,6 +21,12 @@
     "experiments": {
       "typedRoutes": true
     },
-    "owner": "marsellimas-team"
+    "owner": "marsellimas-team",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "05af86db-aa95-45bf-973f-7dc1f9c91825"
+      }
+    }
   }
 }
