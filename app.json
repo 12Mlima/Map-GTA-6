@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "05af86db-aa95-45bf-973f-7dc1f9c91825"
+      }
+    },
+    "android": {
+      "package": "com.marsellimasteam.gta6explorer"
+    }
+  }
+}

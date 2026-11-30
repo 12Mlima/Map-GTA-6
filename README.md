@@ -3,6 +3,7 @@
 Monorepo inicial para um app mobile Android/iOS com mapa interativo de Leonida.
 
 ## Stack
+
 - Mobile: Expo SDK 58, React Native 0.88, Expo Router, TypeScript
 - Mapa: `@maplibre/maplibre-react-native` (build nativo; não funciona no Expo Go)
 - API: NestJS + Bun runtime
@@ -10,17 +11,20 @@ Monorepo inicial para um app mobile Android/iOS com mapa interativo de Leonida.
 - Validação/contratos: Zod (shared)
 
 ## Estrutura
+
 - `apps/mobile`: aplicativo Android/iOS
 - `apps/api`: API NestJS
 - `packages/shared`: contratos compartilhados
 
 ## Próximos passos
+
 1. Definir e validar a fonte do mapa-base (tiles raster/PMTiles ou imagem georreferenciada) e sua licença.
 2. Importar dados comunitários com atribuição e proveniência por ponto.
 3. Implementar autenticação, perfis de progresso e sincronização offline.
 4. Adicionar painel administrativo para moderar pontos e correções.
 
 ## Executar
+
 O scaffold contém os arquivos-base, mas ainda não inclui lockfile nem dependências instaladas.
 
 ```bash
@@ -32,7 +36,6 @@ bun run --cwd apps/api start:dev
 Para MapLibre, crie um development build com EAS ou `npx expo run:android` / `npx expo run:ios`. Expo Go não carrega o módulo nativo.
 
 Configure `EXPO_PUBLIC_MAP_STYLE_URL` com um style JSON compatível e tiles autorizados antes de habilitar a camada real do mapa.
-
 
 ## Integração experimental do mapa comunitário
 

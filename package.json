@@ -1,10 +1,27 @@
 {
   "name": "gta6-explorer",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "mobile": "bun --cwd apps/mobile start",
     "api:dev": "bun --cwd apps/api start:dev",
-    "typecheck": "bun --filter '*' typecheck"
+    "web": "bun --cwd apps/web start",
+    "typecheck": "bun --filter '*' typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "17.14.0",
+    "prettier": "^3.10.1",
+    "react-dom": "19.3.0",
+    "typescript-eslint": "8.74.0"
   }
 }
